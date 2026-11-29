@@ -245,7 +245,7 @@
 
 ## Metal 
 
-- [yangKJ/Harbeth](https://github.com/yangKJ/Harbeth) - 🎨 GPU accelerated image / video and camera filter library based on Metal. Support macOS & iOS. 图像、视频、相机滤镜框架
+- [yangKJ/Harbeth](https://github.com/yangKJ/Harbeth) - 🎨 A texture-first Metal rendering engine for images, camera frames, and video frames on iOS, iPadOS, macOS, and tvOS.
 
 ## OCaml 
 
@@ -319,6 +319,7 @@
 
 ## Python 
 
+- [csslc/PixRestore](https://github.com/csslc/PixRestore) - Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
 - [R44VC0RP/dashsplat](https://github.com/R44VC0RP/dashsplat) - Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.
 - [fdbtrs/IDperturb](https://github.com/fdbtrs/IDperturb) - 
 - [YingJiacheng/RestorerID](https://github.com/YingJiacheng/RestorerID) - 
