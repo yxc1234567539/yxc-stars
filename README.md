@@ -318,6 +318,8 @@
 
 ## Python 
 
+- [Seiun-Sky-debug/SANA-SR](https://github.com/Seiun-Sky-debug/SANA-SR) - Core code for SANA-SR preservation
+- [Seiun-Sky-debug/SANASR](https://github.com/Seiun-Sky-debug/SANASR) - official code for Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
 - [zhaoyang97/Paper-Notes](https://github.com/zhaoyang97/Paper-Notes) - 📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。
 - [csslc/PixRestore](https://github.com/csslc/PixRestore) - Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
