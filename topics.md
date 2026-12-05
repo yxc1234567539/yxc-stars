@@ -597,6 +597,8 @@
 
 ## others 
 
+- [Seiun-Sky-debug/SANA-SR](https://github.com/Seiun-Sky-debug/SANA-SR) - Core code for SANA-SR preservation
+- [Seiun-Sky-debug/SANASR](https://github.com/Seiun-Sky-debug/SANASR) - official code for Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
 - [haoyuhsu/Unified-LDM](https://github.com/haoyuhsu/Unified-LDM) - Official implementation of "Single-Transformer Latent Diffusion"
 - [csslc/PixRestore](https://github.com/csslc/PixRestore) - Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
