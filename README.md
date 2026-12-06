@@ -257,7 +257,6 @@
 
 ## Others 
 
-- [haoyuhsu/Unified-LDM](https://github.com/haoyuhsu/Unified-LDM) - Official implementation of "Single-Transformer Latent Diffusion"
 - [YanCHEN-fr/RDDM](https://github.com/YanCHEN-fr/RDDM) - The official implementation  for "RDDM: Practicing RAW Domain Diffusion Model for Real-world Image Restoration"
 - [enhansome/enhansome-Awesome-Super-Resolution](https://github.com/enhansome/enhansome-Awesome-Super-Resolution) - 
 - [codeman008/Financial_freedom](https://github.com/codeman008/Financial_freedom) - Technical guide to making money and investing（最全赚钱投资指南）
@@ -266,6 +265,7 @@
 - [XiayanZhou/Papers-on-Efficient-Diffusion-Models](https://github.com/XiayanZhou/Papers-on-Efficient-Diffusion-Models) - Papers on Efficient Diffusion Models
 - [JianzeLi-114/D3SR](https://github.com/JianzeLi-114/D3SR) - 
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file for removing AI tells from prose
+- [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) - 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 - [gityihang/LearnIR](https://github.com/gityihang/LearnIR) - Official PyTorch implementation of “LearnIR: Learnable Posterior Sampling for Real-World Image Restoration” (ICLR 2026).
 - [qianguyihao/Web](https://github.com/qianguyihao/Web) - 千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。
 - [xhb-61/Face-Restoration-Image-Super-Resolution-](https://github.com/xhb-61/Face-Restoration-Image-Super-Resolution-) - Papers and analysis
@@ -321,6 +321,7 @@
 - [Seiun-Sky-debug/SANA-SR](https://github.com/Seiun-Sky-debug/SANA-SR) - Core code for SANA-SR preservation
 - [Seiun-Sky-debug/SANASR](https://github.com/Seiun-Sky-debug/SANASR) - official code for Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
+- [haoyuhsu/Unified-LDM](https://github.com/haoyuhsu/Unified-LDM) - Official implementation of "Single-Transformer Latent Diffusion"
 - [zhaoyang97/Paper-Notes](https://github.com/zhaoyang97/Paper-Notes) - 📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。
 - [csslc/PixRestore](https://github.com/csslc/PixRestore) - Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
 - [R44VC0RP/dashsplat](https://github.com/R44VC0RP/dashsplat) - Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.
@@ -453,7 +454,6 @@
 - [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) - Bring portraits to life!
 - [Chanson94/CODSR](https://github.com/Chanson94/CODSR) - [CVPR 2026]
 - [JyChen9811/FaithDiff](https://github.com/JyChen9811/FaithDiff) - [CVPR 2025] FaithDiff for Classic Film Rejuvenation, Old Photo Revival, Social Media Restoration, Image Enhancement and AIGC Enhancement.
-- [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) - 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么
 - [zjYao36/Pref_Restore](https://github.com/zjYao36/Pref_Restore) - 
 - [fengyang1399-pixel/IQPIR](https://github.com/fengyang1399-pixel/IQPIR) - IQPIR Code
 - [WontaeaeKim/LUTwithBGrid](https://github.com/WontaeaeKim/LUTwithBGrid) - The official PyTorch implementation for the paper "Image-adaptive 3D Lookup Tables for Real-time Image Enhancement with Bilateral Grids" (accepted by ECCV 2024)
