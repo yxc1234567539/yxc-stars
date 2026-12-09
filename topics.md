@@ -474,6 +474,7 @@
 - [QiuJueqin/fast-openISP](https://github.com/QiuJueqin/fast-openISP) - fast-openISP: a faster re-implementation of openISP
 - [hellloxiaotian/CFSRCNN](https://github.com/hellloxiaotian/CFSRCNN) - Coarse-to-Fine CNN for Image Super-Resolution (IEEE Transactions on Multimedia,2021)
 - [jhfmat/ISP-pipeline-hdrplus](https://github.com/jhfmat/ISP-pipeline-hdrplus) - Denoise,HDR,Isppipeline,Image-processing(图形处理),camera, Isp ,HDRplus
+- [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - Classical image processing in C++ and OpenCV, with annotated algorithms and image comparisons.
 - [HuiZeng/Image-Adaptive-3DLUT](https://github.com/HuiZeng/Image-Adaptive-3DLUT) - Learning Image-adaptive 3D Lookup Tables for High Performance Photo Enhancement in Real-time
 - [ishit/L1Stabilizer](https://github.com/ishit/L1Stabilizer) - :movie_camera: Video stabilization using L1-norm optimal camera paths.
 - [ElvinC/gyroflow](https://github.com/ElvinC/gyroflow) - [INACTIVE LEGACY VERSION, FIND THE PROJECT HERE: https://github.com/gyroflow/gyroflow] Video stabilization using IMU motion data from internal or external logs
@@ -597,12 +598,17 @@
 - [dyfcalid/CameraCalibration](https://github.com/dyfcalid/CameraCalibration) - Fisheye or Normal Camera Intrinsic and Extrinsic Calibration. Surround Camera Bird Eye View Generator.
 - [andrewdcampbell/seam-carving](https://github.com/andrewdcampbell/seam-carving) - A fast Python implementation of Seam Carving for Content-Aware Image Resizing.
 - [spmallick/learnopencv](https://github.com/spmallick/learnopencv) - Learn OpenCV  : C++ and Python Examples
-- [BBuf/Image-processing-algorithm-Speed](https://github.com/BBuf/Image-processing-algorithm-Speed) - opencv
-- [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - paper implement
+- [BBuf/Image-processing-algorithm-Speed](https://github.com/BBuf/Image-processing-algorithm-Speed) - Historical x86 image-processing experiments in C++, including SSE, AVX2 and OpenCV timing comparisons.
+- [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - Classical image processing in C++ and OpenCV, with annotated algorithms and image comparisons.
 - [sahmad98/Distance_measurement_using_single_camera](https://github.com/sahmad98/Distance_measurement_using_single_camera) - Distance Measurement system using single camera
 
 ## others 
 
+- [jinc1216/DMDP-FR](https://github.com/jinc1216/DMDP-FR) - DMDP-FR: Dynamic Multi-Granularity Discrete Prior Representation for Blind Face Restoration.
+- [Alrightlone/OBS-Diff](https://github.com/Alrightlone/OBS-Diff) - [ICLR 2026] Offical implementation of "OBS-Diff".
+- [shallowdream204/DreamClear](https://github.com/shallowdream204/DreamClear) - [NeurIPS 2024] DreamClear: High-Capacity Real-World Image Restoration with Privacy-Safe Dataset Curation
+- [xh9998/LinearSR](https://github.com/xh9998/LinearSR) - 
+- [Carol-lyh/GateControl](https://github.com/Carol-lyh/GateControl) - 
 - [Seiun-Sky-debug/SANA-SR](https://github.com/Seiun-Sky-debug/SANA-SR) - Core code for SANA-SR preservation
 - [Seiun-Sky-debug/SANASR](https://github.com/Seiun-Sky-debug/SANASR) - official code for Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
@@ -1223,7 +1229,6 @@
 - [pigirons/cpufp](https://github.com/pigirons/cpufp) - A CPU tool for benchmarking the peak of floating points
 - [lhaippp/gyro-video-stabilization](https://github.com/lhaippp/gyro-video-stabilization) - 
 - [youngyangyang04/TechCPP](https://github.com/youngyangyang04/TechCPP) - 【AI时代C++面试&C++学习指南】 🔥
-- [BBuf/how-to-learn-deep-learning-framework](https://github.com/BBuf/how-to-learn-deep-learning-framework) - how to learn PyTorch and OneFlow
 - [flame/how-to-optimize-gemm](https://github.com/flame/how-to-optimize-gemm) - 
 - [HUSTjmx/ShaderToy](https://github.com/HUSTjmx/ShaderToy) - 
 - [qhanson/translucent-image-recolor](https://github.com/qhanson/translucent-image-recolor) - This repository contains the code in paper "Translucent Image Recoloring through Homography Estimation".
@@ -1507,6 +1512,7 @@
 - [wzhouxiff/RestoreFormer](https://github.com/wzhouxiff/RestoreFormer) - [CVPR 2022] RestoreFormer: High-Quality Blind Face Restoration from Undegraded Key-Value Pairs
 - [deepinsight/insightface](https://github.com/deepinsight/insightface) - State-of-the-art 2D and 3D Face Analysis Project
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
+- [BBuf/how-to-learn-deep-learning-framework](https://github.com/BBuf/how-to-learn-deep-learning-framework) - PyTorch and OneFlow internals, with executable notes on tensor storage, autograd, memory and distributed training.
 - [sirius-ai/LPRNet_Pytorch](https://github.com/sirius-ai/LPRNet_Pytorch) - Pytorch Implementation For LPRNet, A High Performance And Lightweight License Plate Recognition Framework.
 - [inisis/brocolli](https://github.com/inisis/brocolli) - Everything in Torch Fx
 - [THU-MIG/torch-model-compression](https://github.com/THU-MIG/torch-model-compression) - 针对pytorch模型的自动化模型结构分析和修改工具集，包含自动分析模型结构的模型压缩算法库
