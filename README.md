@@ -82,7 +82,7 @@
 - [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++
 - [JokerEyeAdas/HDR-ISP](https://github.com/JokerEyeAdas/HDR-ISP) - An ISP Pipeline For  HDR CMOS Image Sensor
 - [ChunelFeng/CThreadPool](https://github.com/ChunelFeng/CThreadPool) - 【A simple used C++ threadpool】一个简单好用，性能优异的，跨平台的C++线程池。欢迎 star & fork
-- [BBuf/Image-processing-algorithm-Speed](https://github.com/BBuf/Image-processing-algorithm-Speed) - opencv
+- [BBuf/Image-processing-algorithm-Speed](https://github.com/BBuf/Image-processing-algorithm-Speed) - Historical x86 image-processing experiments in C++, including SSE, AVX2 and OpenCV timing comparisons.
 - [ermig1979/Simd](https://github.com/ermig1979/Simd) - C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX  for x86/x64, NEON, SVE for ARM, HVX for Hexagon
 - [Alinshans/MyTinySTL](https://github.com/Alinshans/MyTinySTL) - Achieve a tiny STL in C++11
 - [0voice/cpp_new_features](https://github.com/0voice/cpp_new_features) - 2021年最新整理， C++ 学习资料，含C++ 11 / 14 / 17 / 20 / 23 新特性、入门教程、推荐书籍、优质文章、学习笔记、教学视频等
@@ -96,7 +96,7 @@
 - [yossato/virtualGimbal](https://github.com/yossato/virtualGimbal) - virtualGimbal is an electronic stabilize device for videos that were taken by hand held camera. (I.e. DSLR)
 - [yossato/virtualgimbal_ros](https://github.com/yossato/virtualgimbal_ros) - Video stabilization using IMU information. This package stabilizes a video taken with a camera on mobile robots.
 - [ryanfb/torch-warp](https://github.com/ryanfb/torch-warp) - Fully automatic optical flow based image morphing implemented in Torch
-- [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - paper implement
+- [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - Classical image processing in C++ and OpenCV, with annotated algorithms and image comparisons.
 - [nejcgalof/Optical-Flow-using-Dense-Inverse-Search](https://github.com/nejcgalof/Optical-Flow-using-Dense-Inverse-Search) - 
 - [yu-li/FGI](https://github.com/yu-li/FGI) - Code of 'FGI: Fast Guided Global Interpolation for Depth and Motion' (ECCV 2016 spotlight)
 - [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) - C++那些事
@@ -305,7 +305,7 @@
 - [Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision) - A Collection of Papers and Codes for CVPR2026/CVPR2025/CVPR2024/CVPR2021/CVPR2020 Low Level Vision
 - [MarkMoHR/Awesome-Image-Colorization](https://github.com/MarkMoHR/Awesome-Image-Colorization) - :books: A collection of Deep Learning based Image Colorization and Video Colorization papers.
 - [youngyangyang04/TechCPP](https://github.com/youngyangyang04/TechCPP) - 【AI时代C++面试&C++学习指南】 🔥
-- [BBuf/how-to-learn-deep-learning-framework](https://github.com/BBuf/how-to-learn-deep-learning-framework) - how to learn PyTorch and OneFlow
+- [BBuf/how-to-learn-deep-learning-framework](https://github.com/BBuf/how-to-learn-deep-learning-framework) - PyTorch and OneFlow internals, with executable notes on tensor storage, autograd, memory and distributed training.
 - [lynnboy/CppCoreGuidelines-zh-CN](https://github.com/lynnboy/CppCoreGuidelines-zh-CN) - Translation of C++ Core Guidelines [https://github.com/isocpp/CppCoreGuidelines] into Simplified Chinese.
 - [weaiken/ebook](https://github.com/weaiken/ebook) - classic books of computer science!
 - [DAN-AND-DNA/learn-gdb-by-example-for-c](https://github.com/DAN-AND-DNA/learn-gdb-by-example-for-c) - learn gdb by example | gdb 教程 例子
@@ -318,6 +318,11 @@
 
 ## Python 
 
+- [jinc1216/DMDP-FR](https://github.com/jinc1216/DMDP-FR) - DMDP-FR: Dynamic Multi-Granularity Discrete Prior Representation for Blind Face Restoration.
+- [Alrightlone/OBS-Diff](https://github.com/Alrightlone/OBS-Diff) - [ICLR 2026] Offical implementation of "OBS-Diff".
+- [shallowdream204/DreamClear](https://github.com/shallowdream204/DreamClear) - [NeurIPS 2024] DreamClear: High-Capacity Real-World Image Restoration with Privacy-Safe Dataset Curation
+- [xh9998/LinearSR](https://github.com/xh9998/LinearSR) - 
+- [Carol-lyh/GateControl](https://github.com/Carol-lyh/GateControl) - 
 - [Seiun-Sky-debug/SANA-SR](https://github.com/Seiun-Sky-debug/SANA-SR) - Core code for SANA-SR preservation
 - [Seiun-Sky-debug/SANASR](https://github.com/Seiun-Sky-debug/SANASR) - official code for Efficient One-Step Diffusion Restoration Model with Compact Token Compression and Linear Attention
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
