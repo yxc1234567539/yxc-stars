@@ -318,6 +318,7 @@
 
 ## Python 
 
+- [Diiego-HA/CycleDrift](https://github.com/Diiego-HA/CycleDrift) - 
 - [JianzeLi-114/FluxSR](https://github.com/JianzeLi-114/FluxSR) - 
 - [jkwang28/StrSR](https://github.com/jkwang28/StrSR) - Official Repo for ECCV 2026 paper "Spectral and Trajectory Regularization for Diffusion Transformer Super-Resolution"
 - [jinc1216/DMDP-FR](https://github.com/jinc1216/DMDP-FR) - DMDP-FR: Dynamic Multi-Granularity Discrete Prior Representation for Blind Face Restoration.
