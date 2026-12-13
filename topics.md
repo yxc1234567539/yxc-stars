@@ -1522,7 +1522,6 @@
 - [wzhouxiff/RestoreFormer](https://github.com/wzhouxiff/RestoreFormer) - [CVPR 2022] RestoreFormer: High-Quality Blind Face Restoration from Undegraded Key-Value Pairs
 - [deepinsight/insightface](https://github.com/deepinsight/insightface) - State-of-the-art 2D and 3D Face Analysis Project
 - [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration.
-- [BBuf/how-to-learn-deep-learning-framework](https://github.com/BBuf/how-to-learn-deep-learning-framework) - PyTorch and OneFlow internals, with executable notes on tensor storage, autograd, memory and distributed training.
 - [sirius-ai/LPRNet_Pytorch](https://github.com/sirius-ai/LPRNet_Pytorch) - Pytorch Implementation For LPRNet, A High Performance And Lightweight License Plate Recognition Framework.
 - [inisis/brocolli](https://github.com/inisis/brocolli) - Everything in Torch Fx
 - [THU-MIG/torch-model-compression](https://github.com/THU-MIG/torch-model-compression) - 针对pytorch模型的自动化模型结构分析和修改工具集，包含自动分析模型结构的模型压缩算法库
