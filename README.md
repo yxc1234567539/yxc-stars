@@ -389,7 +389,7 @@
 - [hustvl/Turbo-VAED](https://github.com/hustvl/Turbo-VAED) - [AAAI 2026] Turbo-VAED: Fast and Stable Transfer of Video-VAEs to Mobile Devices
 - [cityuhkai/OrionEdit](https://github.com/cityuhkai/OrionEdit) - [CVPR 2026] The Official implementation of "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing".
 - [nunchux-ai/nunchaku](https://github.com/nunchux-ai/nunchaku) - [ICLR2025 Spotlight] SVDQuant: Absorbing Outliers by Low-Rank Components for 4-Bit Diffusion Models
-- [aimagelab/GramSR](https://github.com/aimagelab/GramSR) - Official implementation of "GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution"
+- [aimagelab/GramSR](https://github.com/aimagelab/GramSR) - [ICPR 2026] Official implementation of "GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution"
 - [instantX-research/InstantIR](https://github.com/instantX-research/InstantIR) - InstantIR: Blind Image Restoration with Instant Generative Reference 🔥
 - [SimonGiebenhain/pixel3dmm](https://github.com/SimonGiebenhain/pixel3dmm) - [Official Code] Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction
 - [nunchux-ai/deepcompressor](https://github.com/nunchux-ai/deepcompressor) - Model Compression Toolbox for Large Language Models and Diffusion Models
@@ -438,7 +438,7 @@
 - [mosaicml/diffusion](https://github.com/mosaicml/diffusion) - 
 - [jiatongli2024/NTIRE2026_Mobile_RealWorld_ImageSR](https://github.com/jiatongli2024/NTIRE2026_Mobile_RealWorld_ImageSR) - 
 - [BUG1989/sd1.5-lcm.axera](https://github.com/BUG1989/sd1.5-lcm.axera) - StableDiffusion 1.5 LCM on Axera
-- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 - [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) - Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 - [Blazedengcy/GTASR](https://github.com/Blazedengcy/GTASR) - ICML 2026 - Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution (GTASR)
 - [csslc/PiSA-SR](https://github.com/csslc/PiSA-SR) - [CVPR 2025] Official code repository for "Pixel-level and Semantic-level Adjustable Super-resolution: A Dual-LoRA Approach"
