@@ -178,7 +178,7 @@
 
 - [youngyangyang04/gpt-daichong](https://github.com/youngyangyang04/gpt-daichong) - 国内ChatGPT/Claude充值代充教程合集 2026 | 支付宝微信开通Plus、Claude Pro
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
-- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
 
 ## clash 
@@ -195,7 +195,7 @@
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) - Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [youngyangyang04/gpt-daichong](https://github.com/youngyangyang04/gpt-daichong) - 国内ChatGPT/Claude充值代充教程合集 2026 | 支付宝微信开通Plus、Claude Pro
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
-- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 
 ## computer-vision 
 
@@ -364,7 +364,7 @@
 
 ## developer-tools 
 
-- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 
 ## distributed-systems 
 
@@ -686,7 +686,7 @@
 - [hustvl/Turbo-VAED](https://github.com/hustvl/Turbo-VAED) - [AAAI 2026] Turbo-VAED: Fast and Stable Transfer of Video-VAEs to Mobile Devices
 - [cityuhkai/OrionEdit](https://github.com/cityuhkai/OrionEdit) - [CVPR 2026] The Official implementation of "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing".
 - [nunchux-ai/nunchaku](https://github.com/nunchux-ai/nunchaku) - [ICLR2025 Spotlight] SVDQuant: Absorbing Outliers by Low-Rank Components for 4-Bit Diffusion Models
-- [aimagelab/GramSR](https://github.com/aimagelab/GramSR) - Official implementation of "GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution"
+- [aimagelab/GramSR](https://github.com/aimagelab/GramSR) - [ICPR 2026] Official implementation of "GramSR: Visual Feature Conditioning for Diffusion-Based Super-Resolution"
 - [instantX-research/InstantIR](https://github.com/instantX-research/InstantIR) - InstantIR: Blind Image Restoration with Instant Generative Reference 🔥
 - [SimonGiebenhain/pixel3dmm](https://github.com/SimonGiebenhain/pixel3dmm) - [Official Code] Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction
 - [nunchux-ai/deepcompressor](https://github.com/nunchux-ai/deepcompressor) - Model Compression Toolbox for Large Language Models and Diffusion Models
@@ -1414,7 +1414,7 @@
 
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) - Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
-- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+- [MrGeDiao/shuorenhua](https://github.com/MrGeDiao/shuorenhua) - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 
 ## python 
 
