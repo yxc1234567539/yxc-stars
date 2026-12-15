@@ -317,6 +317,7 @@
 
 ## Python 
 
+- [EternalEvan/InstaRevive](https://github.com/EternalEvan/InstaRevive) - This is the official implementation of InstaRevive: One-Step Image Enhancement via Dynamic Score Matching
 - [Diiego-HA/CycleDrift](https://github.com/Diiego-HA/CycleDrift) - 
 - [JianzeLi-114/FluxSR](https://github.com/JianzeLi-114/FluxSR) - 
 - [jkwang28/StrSR](https://github.com/jkwang28/StrSR) - Official Repo for ECCV 2026 paper "Spectral and Trajectory Regularization for Diffusion Transformer Super-Resolution"
@@ -330,7 +331,7 @@
 - [AMD-AGI/Nitro-E](https://github.com/AMD-AGI/Nitro-E) - Nitro-E is a family of text-to-image diffusion models focused on highly efficient training.
 - [haoyuhsu/Unified-LDM](https://github.com/haoyuhsu/Unified-LDM) - Official implementation of "Single-Transformer Latent Diffusion"
 - [zhaoyang97/Paper-Notes](https://github.com/zhaoyang97/Paper-Notes) - 📚 数千篇 AI、LLM、NLP、CV 顶会论文解读，每篇 5 分钟读懂核心思想。
-- [csslc/PixRestore](https://github.com/csslc/PixRestore) - Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
+- [csslc/PixRestore](https://github.com/csslc/PixRestore) - [AAAI 2027] Official code repository for "PixRestore: Unified Image Restoration via Pixel Diffusion Transformer".
 - [R44VC0RP/dashsplat](https://github.com/R44VC0RP/dashsplat) - Turn a car's dashcam footage into a 3D world you can drive through again: Gaussian splats, a 1 cm road atlas, tracked vehicles and a diffusion-repaired chase view.
 - [fdbtrs/IDperturb](https://github.com/fdbtrs/IDperturb) - 
 - [YingJiacheng/RestorerID](https://github.com/YingJiacheng/RestorerID) - 
