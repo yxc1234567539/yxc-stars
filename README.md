@@ -99,7 +99,7 @@
 - [BBuf/Image-processing-algorithm](https://github.com/BBuf/Image-processing-algorithm) - Classical image processing in C++ and OpenCV, with annotated algorithms and image comparisons.
 - [nejcgalof/Optical-Flow-using-Dense-Inverse-Search](https://github.com/nejcgalof/Optical-Flow-using-Dense-Inverse-Search) - 
 - [yu-li/FGI](https://github.com/yu-li/FGI) - Code of 'FGI: Fast Guided Global Interpolation for Depth and Motion' (ECCV 2016 spotlight)
-- [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) - C++那些事
+- [Light-City/CPlusPlusThings](https://github.com/Light-City/CPlusPlusThings) - C++那些事 (Stories About C++) — Systematic Modern C++11/14/17/20/23, GCC STL Internals, Concurrency, Idioms & Interview Guide (7 Languages)
 - [Erfan-Ahmadi/BokehDepthOfField](https://github.com/Erfan-Ahmadi/BokehDepthOfField) - Implementing Different Algorithms to mimic Bokeh Depth Of Field: A Physical Camera Effect created due to Focal Length, Aperture size, shape
 - [aditya9211/Tellmate](https://github.com/aditya9211/Tellmate) - Screen Flickering Detection
 - [chenghegao4556/megadepth](https://github.com/chenghegao4556/megadepth) - 
@@ -507,7 +507,7 @@
 - [isl-org/PhotorealismEnhancement](https://github.com/isl-org/PhotorealismEnhancement) - Code & Data for Enhancing Photorealism Enhancement
 - [lpiccinelli-eth/UniK3D](https://github.com/lpiccinelli-eth/UniK3D) - [CVPR 2025] UniK3D: Universal Camera Monocular 3D Estimation
 - [DY112/CCMNet](https://github.com/DY112/CCMNet) - [ICCV'25] CCMNet: Leveraging Calibrated Color Correction Matrices for Cross-Camera Color Constancy
-- [ant-research/edicho](https://github.com/ant-research/edicho) - [ICCV 2025] Edicho: Consistent Image Editing in the Wild
+- [robbyant-research/edicho](https://github.com/robbyant-research/edicho) - [ICCV 2025] Edicho: Consistent Image Editing in the Wild
 - [LXDxmu/GRMP-IQA](https://github.com/LXDxmu/GRMP-IQA) - [ICCV 2025] Few-Shot Image Quality Assessment via Adaptation of Vision-Language Models
 - [oufuzhao/MR-FIQA](https://github.com/oufuzhao/MR-FIQA) - Code for MR-FIQA: Face Image Quality Assessment with Multi-Reference Representations from Synthetic Data Generation
 - [SonyResearch/LineBufferNet](https://github.com/SonyResearch/LineBufferNet) - 
