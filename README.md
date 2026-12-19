@@ -143,6 +143,7 @@
 
 ## Jupyter Notebook 
 
+- [JingZe-Liang/SIDED](https://github.com/JingZe-Liang/SIDED) - 
 - [yangwenbo99/content-degradation-disentanglement](https://github.com/yangwenbo99/content-degradation-disentanglement) - The repository for "Towards a Universal Image Degradation Model via Content-Degradation Disentanglement"
 - [yushuaisong/RefReward-SR](https://github.com/yushuaisong/RefReward-SR) - [ECCV2026] RefReward-SR: LR-Conditioned Reward Modeling for Preference-Aligned Super-Resolution
 - [justinpinkney/stable-diffusion](https://github.com/justinpinkney/stable-diffusion) - 
@@ -257,6 +258,7 @@
 
 ## Others 
 
+- [yzb1997/PGP-DiffSR](https://github.com/yzb1997/PGP-DiffSR) - 
 - [YanCHEN-fr/RDDM](https://github.com/YanCHEN-fr/RDDM) - The official implementation  for "RDDM: Practicing RAW Domain Diffusion Model for Real-world Image Restoration"
 - [enhansome/enhansome-Awesome-Super-Resolution](https://github.com/enhansome/enhansome-Awesome-Super-Resolution) - 
 - [codeman008/Financial_freedom](https://github.com/codeman008/Financial_freedom) - Technical guide to making money and investing（最全赚钱投资指南）
@@ -317,6 +319,8 @@
 
 ## Python 
 
+- [liuzhen03/RAW-Flow](https://github.com/liuzhen03/RAW-Flow) - [AAAI 2026 Oral] RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching
+- [SamsungLabs/RawGen](https://github.com/SamsungLabs/RawGen) - 
 - [EternalEvan/InstaRevive](https://github.com/EternalEvan/InstaRevive) - This is the official implementation of InstaRevive: One-Step Image Enhancement via Dynamic Score Matching
 - [Diiego-HA/CycleDrift](https://github.com/Diiego-HA/CycleDrift) - 
 - [JianzeLi-114/FluxSR](https://github.com/JianzeLi-114/FluxSR) - 
@@ -470,7 +474,6 @@
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
 - [Tan-Junwen/VDE](https://github.com/Tan-Junwen/VDE) - [CVPR 2026] VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation
 - [Chuancy-TJU/SpiralDiff](https://github.com/Chuancy-TJU/SpiralDiff) - 
-- [StaryMoon/OSDFace-Unofficial](https://github.com/StaryMoon/OSDFace-Unofficial) - Unofficial PyTorch reproduction for OSDFace: One-Step Diffusion Model for Face Restoration.
 - [nv-tlabs/PiD](https://github.com/nv-tlabs/PiD) - [NeurIPS 2026] PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion
 - [Tr1stesse/DirectEdit](https://github.com/Tr1stesse/DirectEdit) - [ICML 2026] Official implementation for "DirectEdit: Step-Level Accurate Inversion for Flow-Based Image Editing".
 - [vivoCameraResearch/SmartPhotoCrafter](https://github.com/vivoCameraResearch/SmartPhotoCrafter) - official github code for "SmartPhotoCrafter: Unified Reasoning, Generation and Optimization for Automatic Photographic Image Editing"
