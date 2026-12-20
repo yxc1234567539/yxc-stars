@@ -258,6 +258,7 @@
 
 ## Others 
 
+- [yun224/MiPKD](https://github.com/yun224/MiPKD) - Knowledge Distillation with Multi-granularity Mixture of Priors for Image Super-Resolution (official repository)
 - [yzb1997/PGP-DiffSR](https://github.com/yzb1997/PGP-DiffSR) - 
 - [YanCHEN-fr/RDDM](https://github.com/YanCHEN-fr/RDDM) - The official implementation  for "RDDM: Practicing RAW Domain Diffusion Model for Real-world Image Restoration"
 - [enhansome/enhansome-Awesome-Super-Resolution](https://github.com/enhansome/enhansome-Awesome-Super-Resolution) - 
@@ -319,6 +320,7 @@
 
 ## Python 
 
+- [xinghaochen/SLAB](https://github.com/xinghaochen/SLAB) - [ICML 2024] Official PyTorch implementation of "SLAB: Efficient Transformers with Simplified Linear Attention and Progressive Re-parameterized Batch Normalization"
 - [liuzhen03/RAW-Flow](https://github.com/liuzhen03/RAW-Flow) - [AAAI 2026 Oral] RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching
 - [SamsungLabs/RawGen](https://github.com/SamsungLabs/RawGen) - 
 - [EternalEvan/InstaRevive](https://github.com/EternalEvan/InstaRevive) - This is the official implementation of InstaRevive: One-Step Image Enhancement via Dynamic Score Matching
@@ -471,7 +473,7 @@
 - [WontaeaeKim/LUTwithBGrid](https://github.com/WontaeaeKim/LUTwithBGrid) - The official PyTorch implementation for the paper "Image-adaptive 3D Lookup Tables for Real-time Image Enhancement with Bilateral Grids" (accepted by ECCV 2024)
 - [Morefre/Decoupled-Data-Consistency-with-Diffusion-Purification-for-Image-Restoration](https://github.com/Morefre/Decoupled-Data-Consistency-with-Diffusion-Purification-for-Image-Restoration) - 
 - [YlNi26/PASDiff](https://github.com/YlNi26/PASDiff) - [ECCV 2026] PASDiff: Physics-Aware Semantic Guidance for Joint Real-World Low-Light Face Enhancement and Restoration
-- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
+- [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [Tan-Junwen/VDE](https://github.com/Tan-Junwen/VDE) - [CVPR 2026] VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation
 - [Chuancy-TJU/SpiralDiff](https://github.com/Chuancy-TJU/SpiralDiff) - 
 - [nv-tlabs/PiD](https://github.com/nv-tlabs/PiD) - [NeurIPS 2026] PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion
