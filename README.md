@@ -693,7 +693,7 @@
 - [alexch1/ImageProcessing](https://github.com/alexch1/ImageProcessing) - 
 - [HUSTSYJ/DA_dahazing](https://github.com/HUSTSYJ/DA_dahazing) - Domain Adaptation for Image Dehazing, CVPR2020
 - [liuye123321/DMT-Net](https://github.com/liuye123321/DMT-Net) - Image dehazing
-- [cnyvfang/CORUN-Colabator](https://github.com/cnyvfang/CORUN-Colabator) - [NeurIPS2024 Spotlight] Real-world Image Dehazing with Coherence-based Pseudo Labeling and Cooperative Unfolding Network
+- [cnyvfang/CORUN-Colabator](https://github.com/cnyvfang/CORUN-Colabator) - [NeurIPS 2024 Spotlight] Real-world Image Dehazing with Coherence-based Pseudo Labeling and Cooperative Unfolding Network
 - [ErinChen1/EPDN](https://github.com/ErinChen1/EPDN) - Enhanced Pix2pix Dehazing Network, accepted by CVPR 2019
 - [wtjiang98/PSGAN](https://github.com/wtjiang98/PSGAN) - PyTorch code for "PSGAN: Pose and Expression Robust Spatial-Aware GAN for Customizable Makeup Transfer" (CVPR 2020 Oral)
 - [huangzhikun1995/IPM-Net](https://github.com/huangzhikun1995/IPM-Net) - IJCAI-2020 Real-World Automatic Makeup via Identity Preservation Makeup Net
