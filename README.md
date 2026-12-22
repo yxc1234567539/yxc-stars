@@ -138,6 +138,7 @@
 
 ## JavaScript 
 
+- [xuan9-9/CR-Diff](https://github.com/xuan9-9/CR-Diff) - 
 - [OpenImagingLab/InstantRetouch](https://github.com/OpenImagingLab/InstantRetouch) - [CVPR 2026] InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space
 - [mohitmishra786/low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) - A curated suite of AI agent skills for systems and low-level programming with C/C++, Rust, and Zig toolchains, covering compilers, debuggers, profilers, build systems, sanitizers, and binary analysis
 
@@ -320,6 +321,9 @@
 
 ## Python 
 
+- [Xiaomeng-Yang/ALTER](https://github.com/Xiaomeng-Yang/ALTER) - 
+- [rezashkv/diffusion_pruning](https://github.com/rezashkv/diffusion_pruning) - [ICLR 2025] Adaptive prompt tailored pruning of T2I diffusion models.
+- [YaNgZhAnG-V5/EcoDiff](https://github.com/YaNgZhAnG-V5/EcoDiff) - [ICLR2026] Learnable Sparsity for Vision Generative Models
 - [xinghaochen/SLAB](https://github.com/xinghaochen/SLAB) - [ICML 2024] Official PyTorch implementation of "SLAB: Efficient Transformers with Simplified Linear Attention and Progressive Re-parameterized Batch Normalization"
 - [liuzhen03/RAW-Flow](https://github.com/liuzhen03/RAW-Flow) - [AAAI 2026 Oral] RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching
 - [SamsungLabs/RawGen](https://github.com/SamsungLabs/RawGen) - 
