@@ -615,6 +615,10 @@
 
 ## others 
 
+- [Xiaomeng-Yang/ALTER](https://github.com/Xiaomeng-Yang/ALTER) - 
+- [rezashkv/diffusion_pruning](https://github.com/rezashkv/diffusion_pruning) - [ICLR 2025] Adaptive prompt tailored pruning of T2I diffusion models.
+- [xuan9-9/CR-Diff](https://github.com/xuan9-9/CR-Diff) - 
+- [YaNgZhAnG-V5/EcoDiff](https://github.com/YaNgZhAnG-V5/EcoDiff) - [ICLR2026] Learnable Sparsity for Vision Generative Models
 - [yun224/MiPKD](https://github.com/yun224/MiPKD) - Knowledge Distillation with Multi-granularity Mixture of Priors for Image Super-Resolution (official repository)
 - [xinghaochen/SLAB](https://github.com/xinghaochen/SLAB) - [ICML 2024] Official PyTorch implementation of "SLAB: Efficient Transformers with Simplified Linear Attention and Progressive Re-parameterized Batch Normalization"
 - [yzb1997/PGP-DiffSR](https://github.com/yzb1997/PGP-DiffSR) - 
