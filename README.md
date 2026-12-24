@@ -580,7 +580,7 @@
 - [bupt-ai-cz/BCI](https://github.com/bupt-ai-cz/BCI) - BCI: Breast Cancer Immunohistochemical Image Generation through Pyramid Pix2pix
 - [goldbema/WeightedLeastSquaresFilter](https://github.com/goldbema/WeightedLeastSquaresFilter) - Implementation of Z. Farbman, R. Fattal, D. Lischinski, and R. Szeliski, 'Edge-Preserving Decompositions for Multi-Scale Tone and Detail Manipulation' (2008)
 - [pengbo-learn/python-face-relighting](https://github.com/pengbo-learn/python-face-relighting) - A python implementation of portrait lighting transfer using a mass transport approach.
-- [peacewang017/shortcut-models-torch](https://github.com/peacewang017/shortcut-models-torch) - Implementation of "One Step Diffusion via Shortcut Models” (ICLR '25)
+- [peacewang017/shortcut-models-torch](https://github.com/peacewang017/shortcut-models-torch) - Third-party implementation of "One Step Diffusion via Shortcut Models” (ICLR '25)
 - [amilbhagat/Conditional-Consistency-Models](https://github.com/amilbhagat/Conditional-Consistency-Models) - This repository contains the official implementation and supplementary materials for the research paper "Conditional Consistency Guided Image Translation and Enhancement". It explores advanced consist
 - [Coordi777/ACD_S2ODPM](https://github.com/Coordi777/ACD_S2ODPM) - The official implementation of the paper Accelerating Diffusion for SAR-to-Optical Image Translation via Adversarial Consistency Distillation.
 - [yukara-ikemiya/modified-shortcut-models-pytorch](https://github.com/yukara-ikemiya/modified-shortcut-models-pytorch) - PyTorch implementation of Shortcut Models [Frans, 2025] with little modification
