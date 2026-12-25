@@ -79,7 +79,7 @@
 - [flyeyesport/flicker_remover](https://github.com/flyeyesport/flicker_remover) - Source code for "Realtime flicker removal for fast video streaming" paper.
 - [XiaZixun/Edit_Propagation_via_Color_Palettes](https://github.com/XiaZixun/Edit_Propagation_via_Color_Palettes) - 
 - [dengyueyun666/Image-Contrast-Enhancement](https://github.com/dengyueyun666/Image-Contrast-Enhancement) - C++ implementation of several image contrast enhancement techniques.
-- [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++
+- [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.
 - [JokerEyeAdas/HDR-ISP](https://github.com/JokerEyeAdas/HDR-ISP) - An ISP Pipeline For  HDR CMOS Image Sensor
 - [ChunelFeng/CThreadPool](https://github.com/ChunelFeng/CThreadPool) - 【A simple used C++ threadpool】一个简单好用，性能优异的，跨平台的C++线程池。欢迎 star & fork
 - [BBuf/Image-processing-algorithm-Speed](https://github.com/BBuf/Image-processing-algorithm-Speed) - Historical x86 image-processing experiments in C++, including SSE, AVX2 and OpenCV timing comparisons.
@@ -321,6 +321,7 @@
 
 ## Python 
 
+- [wzhu121/SMFSR](https://github.com/wzhu121/SMFSR) - [NeurIPS 2026 Spotlight]Official implementation of the paper "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement".
 - [TIGER-AI-Lab/EditReward](https://github.com/TIGER-AI-Lab/EditReward) - EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing [ICLR 2026]
 - [Xiaomeng-Yang/ALTER](https://github.com/Xiaomeng-Yang/ALTER) - 
 - [rezashkv/diffusion_pruning](https://github.com/rezashkv/diffusion_pruning) - [ICLR 2025] Adaptive prompt tailored pruning of T2I diffusion models.
