@@ -614,6 +614,7 @@
 
 ## others 
 
+- [MediaX-SJTU/TEASR](https://github.com/MediaX-SJTU/TEASR) - Official implement of TEASR: Training-Efficient Any-Step Diffusion Transformer for Real-World Image Super-Resolution (ECCV2026)
 - [wzhu121/SMFSR](https://github.com/wzhu121/SMFSR) - [NeurIPS 2026 Spotlight]Official implementation of the paper "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement".
 - [TIGER-AI-Lab/EditReward](https://github.com/TIGER-AI-Lab/EditReward) - EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing [ICLR 2026]
 - [Xiaomeng-Yang/ALTER](https://github.com/Xiaomeng-Yang/ALTER) - 
