@@ -259,6 +259,7 @@
 
 ## Others 
 
+- [gobunu/CloserFace](https://github.com/gobunu/CloserFace) - 
 - [yun224/MiPKD](https://github.com/yun224/MiPKD) - Knowledge Distillation with Multi-granularity Mixture of Priors for Image Super-Resolution (official repository)
 - [yzb1997/PGP-DiffSR](https://github.com/yzb1997/PGP-DiffSR) - 
 - [YanCHEN-fr/RDDM](https://github.com/YanCHEN-fr/RDDM) - The official implementation  for "RDDM: Practicing RAW Domain Diffusion Model for Real-world Image Restoration"
@@ -266,6 +267,7 @@
 - [codeman008/Financial_freedom](https://github.com/codeman008/Financial_freedom) - Technical guide to making money and investing（最全赚钱投资指南）
 - [CherryJoshi/RL-IR](https://github.com/CherryJoshi/RL-IR) - 
 - [Jiang-yan-wei/SFIQA](https://github.com/Jiang-yan-wei/SFIQA) - Official implementation of "Surveillance Facial Image Quality Assessment: A Multi-dimensional Dataset and Lightweight Model"
+- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
 - [XiayanZhou/Papers-on-Efficient-Diffusion-Models](https://github.com/XiayanZhou/Papers-on-Efficient-Diffusion-Models) - Papers on Efficient Diffusion Models
 - [JianzeLi-114/D3SR](https://github.com/JianzeLi-114/D3SR) - 
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file for removing AI tells from prose
@@ -321,6 +323,7 @@
 
 ## Python 
 
+- [moriyaya/DeLang-SR](https://github.com/moriyaya/DeLang-SR) - NeurIPS 2026: Decoupling Direction and Magnitude — Language-Steered Flow Matching for Super-Resolution in the Dark
 - [MediaX-SJTU/TEASR](https://github.com/MediaX-SJTU/TEASR) - Official implement of TEASR: Training-Efficient Any-Step Diffusion Transformer for Real-World Image Super-Resolution (ECCV2026)
 - [wzhu121/SMFSR](https://github.com/wzhu121/SMFSR) - [NeurIPS 2026 Spotlight]Official implementation of the paper "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement".
 - [TIGER-AI-Lab/EditReward](https://github.com/TIGER-AI-Lab/EditReward) - EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing [ICLR 2026]
@@ -414,7 +417,6 @@
 - [yfyang007/RealRestorer](https://github.com/yfyang007/RealRestorer) - 
 - [csbowei/ART](https://github.com/csbowei/ART) - [ECCV2026] Anchoring on Reality: Breaking the Pseudo-Target Ceiling in Makeup Transfer
 - [vivoCameraResearch/BeautyGRPO](https://github.com/vivoCameraResearch/BeautyGRPO) - 
-- [blader/humanizer](https://github.com/blader/humanizer) - Agent skill that removes signs of AI-generated writing from text
 - [zirui0625/HDRFace](https://github.com/zirui0625/HDRFace) - HDRFace: Rethinking Face Restoration with High-Dimensional Representation
 - [RedMediaTech/ODTSR](https://github.com/RedMediaTech/ODTSR) - [CVPR2026] ODTSR: This repo is the official implementation of "One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution"
 - [libozhu03/PassionSR](https://github.com/libozhu03/PassionSR) - 
