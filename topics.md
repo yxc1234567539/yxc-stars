@@ -624,6 +624,8 @@
 
 ## others 
 
+- [gobunu/CloserFace](https://github.com/gobunu/CloserFace) - 
+- [moriyaya/DeLang-SR](https://github.com/moriyaya/DeLang-SR) - NeurIPS 2026: Decoupling Direction and Magnitude — Language-Steered Flow Matching for Super-Resolution in the Dark
 - [MediaX-SJTU/TEASR](https://github.com/MediaX-SJTU/TEASR) - Official implement of TEASR: Training-Efficient Any-Step Diffusion Transformer for Real-World Image Super-Resolution (ECCV2026)
 - [wzhu121/SMFSR](https://github.com/wzhu121/SMFSR) - [NeurIPS 2026 Spotlight]Official implementation of the paper "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement".
 - [TIGER-AI-Lab/EditReward](https://github.com/TIGER-AI-Lab/EditReward) - EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing [ICLR 2026]
