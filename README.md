@@ -323,6 +323,7 @@
 
 ## Python 
 
+- [Ry3nG/SA-LUT](https://github.com/Ry3nG/SA-LUT) - SA-LUT: Spatial Adaptive 4D Look-Up Table for Photorealistic Style Transfer
 - [moriyaya/DeLang-SR](https://github.com/moriyaya/DeLang-SR) - NeurIPS 2026: Decoupling Direction and Magnitude — Language-Steered Flow Matching for Super-Resolution in the Dark
 - [MediaX-SJTU/TEASR](https://github.com/MediaX-SJTU/TEASR) - Official implement of TEASR: Training-Efficient Any-Step Diffusion Transformer for Real-World Image Super-Resolution (ECCV2026)
 - [wzhu121/SMFSR](https://github.com/wzhu121/SMFSR) - [NeurIPS 2026 Spotlight]Official implementation of the paper "Noise-Started One-Step Real-World Super-Resolution via LR-Conditioned SplitMeanFlow and GAN Refinement".
@@ -936,7 +937,7 @@
 - [p1y2z3/SDAP](https://github.com/p1y2z3/SDAP) - Random Sub-Samples Generation for Self-Supervised Real Image Denoising (ICCV 2023)
 - [createcolor/nightimaging24](https://github.com/createcolor/nightimaging24) - Repo with code for NIR'24 challange
 - [HUST-IAL/CoTF](https://github.com/HUST-IAL/CoTF) - The code of paper "Real-Time Exposure Correction via Collaborative Transformations and Adaptive Sampling" (CVPR 2024)
-- [chaofengc/IQA-PyTorch](https://github.com/chaofengc/IQA-PyTorch) - 🔎 🖼️ 🔥PyTorch Toolbox for Image Quality Assessment, including PSNR, SSIM, LPIPS, FID, NIQE, NRQM(Ma), MUSIQ, TOPIQ, NIMA, DBCNN, BRISQUE, PI and more...
+- [chaofengc/IQA-PyTorch](https://github.com/chaofengc/IQA-PyTorch) - 🔎🖼️🔥PyTorch Toolbox for Image Quality Assessment, including PSNR, SSIM, LPIPS, FID, NIQE, NRQM(Ma), MUSIQ, TOPIQ, NIMA, DBCNN, BRISQUE, PI and more...
 - [q935970314/Deep-FlexISP](https://github.com/q935970314/Deep-FlexISP) - This is the official implementation of "Deep-FlexISP: A Three-Stage Framework for Night Photography Rendering"
 - [YuZheng9/C2PNet](https://github.com/YuZheng9/C2PNet) - [CVPR 2023] Curricular Contrastive Regularization for Physics-aware Single Image Dehazing
 - [RQ-Wu/RIDCP_dehazing](https://github.com/RQ-Wu/RIDCP_dehazing) - [CVPR 2023] | RIDCP: Revitalizing Real Image Dehazing via High-Quality Codebook Priors
