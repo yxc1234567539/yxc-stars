@@ -567,7 +567,7 @@
 - [xudonmao/PairEdit](https://github.com/xudonmao/PairEdit) - 
 - [nftblackmagic/catvton-flux](https://github.com/nftblackmagic/catvton-flux) - 
 - [Peyton-Chen/RegionE](https://github.com/Peyton-Chen/RegionE) - [ICLR 2026] The official implementation of "RegionE: Adaptive Region-Aware Generation for Efficient Image Editing"
-- [River-Zhang/ICEdit](https://github.com/River-Zhang/ICEdit) - [NeurIPS 2025] Image editing is worth a single LoRA! 0.1% training data for fantastic image editing! Surpasses GPT-4o in ID persistence~ MoE ckpt released! Only 4GB VRAM is enough to run!
+- [River-Zhang/ICEdit](https://github.com/River-Zhang/ICEdit) - [NeurIPS 2025] Image editing is worth a single LoRA! 0.1% training data for fantastic image editing! Surpasses GPT-4o in ID persistence! Only 4GB VRAM is enough to run!
 - [ZouShilong1024/CycleDiff](https://github.com/ZouShilong1024/CycleDiff) - [TIP 2026] CycleDiff: Cycle Diffusion Models for Unpaired Image-to-image Translation
 - [showlab/PhotoDoodle](https://github.com/showlab/PhotoDoodle) - [ICCV 2025] Code Implementation of  "ArtEditor: Learning Customized Instructional Image Editor from Few-Shot Examples"
 - [showlab/OmniConsistency](https://github.com/showlab/OmniConsistency) - The official code implementation of the paper "OmniConsistency: Learning Style-Agnostic Consistency from Paired Stylization Data."
